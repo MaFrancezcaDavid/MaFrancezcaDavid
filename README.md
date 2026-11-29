@@ -12,7 +12,7 @@ My journey in technology began when I pursued the **Bachelor of Science in Infor
 
 **Bachelor of Science in Information Technology**  
 🏫 New Era University  
-📅 2021 – Present
+📅 2025 – Present
 
 ## 📜 Certifications
 

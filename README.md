@@ -16,9 +16,9 @@ My journey in technology began when I pursued the **Bachelor of Science in Infor
 
 ## 📜 Certifications
 
-- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/)
-- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/)
-- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/)
+- [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate]([https://catalog-education.oracle.com/](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B774A92FC0A0D88DC68B87DDD67F2254F25586E0DFE4764BF12E2622D0A393A8))
+- [Oracle Cloud Data Management 2026 Certified Foundations Associate]([https://catalog-education.oracle.com/](https://catalog-education.oracle.com/pls/certview/sharebadge?id=7E6AA553DE9495BA7EC3F9A39D28B4EEDCD363814B4B36C4A6D2762D44173477))
+- [Oracle Cloud Infrastructure 2026 Certified Foundations Associate]([https://catalog-education.oracle.com/](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B5AC161D0F1567CF6F65900897170E776D7FCD1F7E79D8A9598359D328C60587))
 - [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/)
 
 ## 🛠️ Skills & Technologies

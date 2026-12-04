@@ -38,7 +38,7 @@ My journey in technology began when I pursued the **Bachelor of Science in Infor
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [Visit My LinkedIn Profile](https://www.linkedin.com/)
+- 💼 LinkedIn: [Visit My LinkedIn Profile](www.linkedin.com/in/ma-francezca-david-4a6075267)
 - 📧 Email: [frnczc15@gmail.com](mailto:frnczc15@gmail.com)
 
 ---
